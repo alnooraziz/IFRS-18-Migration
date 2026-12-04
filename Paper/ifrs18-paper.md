@@ -148,18 +148,34 @@ Section 6.1 classifies every item and gives its basis. Four items need judgement
 
 ### 6.2 Illustrative reconciliation for each line item ([R1] ¶C3)
 
-| IAS 1 line | IAS 1 | IFRS 18 line(s) |
-|---|---:|---|
-| Revenue, cost of sales, distribution, administrative | 18,000 / (14,400) / (1,350) / (620) | Unchanged |
-| Other income | 310 | Scrap sales 100; vehicle gain 30 (operating); interest income 140; dividend income 40 (investing) |
-| Other expenses | (95) | WPPF and WWF (70); exchange loss (25) (operating) |
-| Operating profit | 1,845 | Operating profit 1,665 (−180) |
-| Share of profit of associate | 75 | Unchanged (investing) |
-| — | — | New: profit before financing and income taxes 1,920 |
-| Finance costs | (410) | Interest on borrowings (350); interest on leases (60) (financing) |
-| Profit before tax / taxation / profit | 1,510 / (450) / 1,060 | Unchanged |
+These are FY2026 figures, for illustration only. The required disclosure will reconcile the actual FY2027 comparative figures.
 
-**Check:** 1,665 + 255 − 410 − 450 = **1,060**.
+| Line item | IAS 1 | Adjustment | IFRS 18 |
+|---|---:|---:|---:|
+| Revenue | 18,000 | – | 18,000 |
+| Cost of sales | (14,400) | – | (14,400) |
+| Gross profit | 3,600 | – | 3,600 |
+| Distribution costs | (1,350) | – | (1,350) |
+| Administrative expenses | (620) | – | (620) |
+| Other income | 310 | (310) | – |
+| Scrap sales | – | 100 | 100 |
+| Gain on disposal of delivery vehicles | – | 30 | 30 |
+| Other expenses | (95) | 95 | – |
+| WPPF and WWF | – | (70) | (70) |
+| Exchange loss on supplier payable | – | (25) | (25) |
+| **Operating profit** | **1,845** | **(180)** | **1,665** |
+| Share of profit of associate | 75 | – | 75 |
+| Interest income | – | 140 | 140 |
+| Dividend income | – | 40 | 40 |
+| **Profit before financing and income taxes** (new subtotal) | – | – | **1,920** |
+| Finance costs | (410) | 410 | – |
+| Interest on borrowings | – | (350) | (350) |
+| Interest on lease liabilities | – | (60) | (60) |
+| **Profit before tax** | **1,510** | – | **1,510** |
+| Income tax expense | (450) | – | (450) |
+| **Profit for the year** | **1,060** | – | **1,060** |
+
+**Check:** the adjustments net to nil, and 1,665 + 255 − 410 − 450 = **1,060**.
 
 **Economic effect: none.** Operating margin falls from 10.25% to 9.25% and the aligned EBITDA margin from 11.92% to 10.92%. Both changes are classification only; cash, profit and debt capacity are unchanged.
 
@@ -192,7 +208,7 @@ A lender-only compliance figure is not a public communication ([R1] B119). Optio
 
 IFRS 18 governs presentation in the financial statements ([R1] ¶1–2); it does not change the contract.
 
-| Contractual scenario | EBITDA | Finance costs | Cover | Headroom over 1,640 |
+| Contractual scenario | EBITDA | Finance costs | Cover | Headroom over minimum required EBITDA |
 |---|---:|---:|---:|---:|
 | A. Current definition retained | 2,145 | 410 | **5.23x** | 505 |
 | B. Follows reported operating profit plus D&A | 1,965 | 410 | **4.79x** | 325 |
