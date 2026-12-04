@@ -1,6 +1,6 @@
 # From IAS 1 to IFRS 18: Implications for Saher Distributors Limited
 
-**To:** CFO · **Date:** 3 December 2026 · **Figures:** Rs million, from the brief (Saher is fictional).
+**To:** CFO · **Date:** 4 December 2026 · **Figures:** Rs million, from the brief (Saher is fictional).
 
 **Citations:** ([Ref] paragraph or page). Links are in Section 11; "p. A10xx" refers to pages in the attached IFRS 18 edition.
 
@@ -31,7 +31,7 @@ The IASB issued IFRS 18 in April 2024. It concentrated on the statement of profi
 - **Transition.** IFRS 18 applies retrospectively under IAS 8, without the quantitative information in IAS 8 ¶28(f) ([R1] ¶C2).
 - **Annual reconciliation.** Each line item of the comparative period's statement of profit or loss must be reconciled from IAS 1 to IFRS 18 ([R1] ¶C3).
 - **First-year interims.** IAS 34 reports show all headings and required subtotals, with line-by-line reconciliations for the comparative quarter and year-to-date ([R1] ¶C4–C5). The MPM (¶117–125) and aggregation (¶41–45) rules apply to them ([R1] ¶5).
-- **Third statement of financial position.** It is required only if a reclassification materially affects the opening position of the comparative period ([R1] ¶37).
+- **Third statement of financial position.** Required only if reclassification materially affects the comparative period's opening position ([R1] ¶37).
 
 ### 3.2 Adoption in Pakistan
 
@@ -70,7 +70,7 @@ Entities that invest or lend as a main business, such as banks, insurers and les
 Saher may keep presenting expenses by function, with cost of sales on its own line ([R1] ¶78, ¶82(a)). Doing so brings two further requirements:
 
 - a qualitative description of the nature of the expenses in each function line ([R1] ¶82(b));
-- a single note giving depreciation, amortisation, employee benefits, impairments and inventory write-downs, analysed by line item, and listing any line items outside the operating category that include those amounts ([R1] ¶83, p. A1020).
+- one note analysing depreciation, amortisation, employee benefits, impairments and inventory write-downs by line item, and naming any lines outside the operating category that include them ([R1] ¶83).
 
 ### 4.3 Management-defined performance measures
 
@@ -94,14 +94,16 @@ Items are grouped on shared characteristics and split where material ([R1] ¶41�
 
 ## 5. Application of IFRS 18 to Saher Distributors Limited
 
-- **Vehicle gain.** A gain on disposing of property, plant and equipment follows the category of the asset's income, so it is operating ([R1] B60(a)).
-- **Exchange loss.** The exchange loss on the foreign supplier's payable follows the category of the payable itself, which is operating ([R1] B53(a), B65–B68). It would move only if the payable carried identified interest ([R1] B67).
-- **WPPF and WWF.** Operating: the brief shows WWF outside taxation, and only IAS 12 taxes go in the income taxes category ([R1] ¶67). The Interpretations Committee concluded non-IAS 12 charges cannot go there ([R7] p. 3, ¶6); the IASB has deferred its decision while exploring an amendment for Pillar Two taxes ([R7] p. 1, ¶2).
-- **Investing and financing.** Interest (140), dividends (40) and the associate (75) are investing; borrowing (350) and lease (60) interest are financing ([R1] ¶53, ¶60–61).
+Section 6.1 classifies every item with its basis. Four items need judgement:
 
-**Disaggregation.** IAS 1's "Other income" of 310 now spans two categories and has to be split ([R1] ¶41). Interest revenue is a required line item ([R1] ¶75(b)(i)), so it appears separately from dividends.
+- **Gain on disposal of vehicles (30): operating.** Delivery vehicles are used in operations. A gain on disposing of property, plant and equipment goes in the same category as the asset's income ([R1] B60(a)).
+- **Exchange loss on the supplier payable (25): operating.** Exchange differences follow the item that gives rise to them. Here that item is a trade payable for goods ([R1] B53(a), B65). The loss would be classified differently only if the payable carried interest that Saher identifies separately ([R1] B67).
+- **WPPF and WWF (70): operating.** The income taxes category holds only taxes within the scope of IAS 12 ([R1] ¶67). The brief presents these charges outside taxation, and the IFRS Interpretations Committee has concluded that charges outside IAS 12 cannot be classified as income taxes ([R6] p. 3, ¶6). The IASB has deferred its decision while it explores an amendment ([R6] p. 1, ¶2).
+- **Investment income (255): investing.** This covers interest of 140, dividends of 40 and the associate's share of profit of 75. Saher does not invest as a main business activity, so this income is investing ([R1] ¶53).
 
-**Required notes.** The ¶83 note analyses depreciation (280), amortisation (20), employee benefits (1,150) and write-downs (45) by function line; the split is not supplied. The ¶82(b) note describes each line (e.g. distribution: fleet, staff, depreciation). No ¶83 amounts appear outside operating ([R1] ¶82(b), ¶83).
+**Disaggregation.** The IAS 1 line "Other income" (310) now spans two categories, so it must be split ([R1] ¶41). Interest revenue is also a required line item of its own ([R1] ¶75(b)(i)).
+
+**Notes.** Because Saher presents expenses by function, it needs the notes described in Section 4.2. The ¶83 note will analyse depreciation (280), amortisation (20), employee benefits (1,150) and inventory write-downs (45) by function line. The brief does not provide that split.
 
 ## 6. Restated statement of profit or loss and numerical reconciliation
 
@@ -148,9 +150,9 @@ Items are grouped on shared characteristics and split where material ([R1] ¶41�
 
 ### 7.1 EBITDA
 
-**Current definition (2,145).** This measure includes 180 of investing income, so it is not the operating-profit-before-D&A subtotal excluded by ¶118(b). Saher uses it in investor briefings, so it is an MPM ([R1] ¶117, ¶119). The name "earnings before interest" also risks misleading readers, since the measure includes interest income ([R1] ¶123, B135).
+**Current definition (2,145).** Because it includes 180 of investing income, it falls outside the ¶118(b) exclusion. Saher uses it in investor briefings, so it is an MPM ([R1] ¶117, ¶119). Its label is also misleading, because "earnings before interest" includes interest income ([R1] ¶123, B135).
 
-The required reconciliation runs through the closest subtotal in ¶118, and then to operating profit, because that subtotal is not presented ([R1] ¶123(c), B140):
+The reconciliation runs to the closest ¶118 subtotal and then to operating profit ([R1] ¶123(c), B140):
 
 | Step | Rs m |
 |---|---:|
@@ -169,24 +171,26 @@ The required reconciliation runs through the closest subtotal in ¶118, and then
 | Current | 2,145 | 410 | **5.23x** | 1,640 | 505 |
 | IFRS 18 | 1,965 | 410 | **4.79x** | 1,640 | 325 |
 
-Headroom falls by 180 (36%) and the finance-cost breach point drops from 536 to **491**; excluding lease interest, cover would be 5.61x. The outcome depends on the unseen loan agreement (independent definitions or a frozen-GAAP clause). If the loan is non-current with covenants tested within 12 months, the risk must be disclosed ([R1] B106).
+1. **Headroom narrows.** On the IFRS 18 basis, headroom falls by 180, from 505 to 325 (36%). Finance costs could rise to 491 before a breach, compared with 536 today.
+2. **The loan agreement decides the outcome.** If it defines EBITDA independently or freezes the accounting basis, the cover stays at 5.23x. If it refers to reported operating profit, the cover becomes 4.79x. Excluding lease interest would give 5.61x on that basis (1,965 ÷ 350). The agreement was not supplied.
+3. **Disclosure may be required.** If the loan is classified as non-current and its covenant is tested within 12 months of the reporting date, Saher must disclose the risk of early repayment ([R1] B106).
 
 ### 7.3 Adjusted profit after tax
 
-This is a subtotal used in public communications, so it is an **MPM**. It must be reconciled to profit for the year, with the tax effect calculated by one of the methods in B141 ([R1] ¶123(c)–(e), B141). The brief does not give a tax rate. **For illustration only**, the effective rate implied by the brief's figures (450 ÷ 1,510 = 29.8%) gives a tax effect of 9 and adjusted profit of **1,039** (1,060 − 30 + 9).
+This publicly used subtotal is an **MPM**. It must be reconciled to profit for the year, using a B141 method for the tax effect ([R1] ¶123(c)–(e), B141). The brief gives no tax rate. **For illustration only**, the effective rate implied by the brief's figures (450 ÷ 1,510 = 29.8%) gives a tax effect of 9 and adjusted profit of **1,039** (1,060 − 30 + 9).
 
 ### 7.4 Investor briefings
 
 - MPMs in written briefings and quarterly reports must match the audited MPM note ([R1] ¶5, B119).
 - A definition change needs an explanation, reasons and restated comparatives ([R1] ¶124).
-- Operating profit falls about 10% with profit unchanged; brief analysts early so this is not read as weaker performance.
+- Operating profit falls about 10% with profit unchanged; brief analysts early.
 
 ## 8. Consequential amendments to IAS 7
 
-These amendments take effect together with IFRS 18 ([R1] Appendix D, p. A1074). For Saher, as an entity without a specified main business activity, they do two things:
+These amendments take effect with IFRS 18 ([R1] Appendix D). For Saher they:
 
-- **Indirect method.** The reconciliation starts from operating profit instead of profit before tax ([R4] p. 137, citing IAS 7 ¶18(b); [R3] p. 15).
-- **Fixed classification.** Interest paid and dividends paid are financing, and interest received and dividends received are investing ([R4] p. 137, citing IAS 7 ¶33A and ¶34A; [R3] p. 15).
+- **Indirect method.** Start the reconciliation from operating profit, not profit before tax ([R4] p. 137, citing IAS 7 ¶18(b); [R3] p. 15).
+- **Fixed classification.** Classify interest and dividends paid as financing, and interest and dividends received as investing ([R4] p. 137, citing IAS 7 ¶33A and ¶34A; [R3] p. 15).
 
 | Cash flow | Today | Under amended IAS 7 | Effect on operating cash flow |
 |---|---|---|---:|
@@ -200,9 +204,9 @@ Operating cash flow rises by 220 purely through reclassification; total cash doe
 
 ## 9. Recommendations to the CFO
 
-1. **Restate FY2027 now.** By 31 December 2026, map the GL to IFRS 18 categories, re-map July–November and run both bases in parallel. Name a project lead and budget the GL tagging and ¶83 analysis (needed for ¶C3).
-2. **Review the term loan in Q3 FY2027.** Confirm the definitions and any frozen-GAAP clause. If unclear, agree with the lender to keep the current basis or reset the 4.0x threshold before headroom falls to 325.
-3. **Redefine EBITDA as 1,965 (the ¶118(b) basis)** from FY2027 briefings, showing a bridge from 2,145. This keeps EBITDA outside the MPM rules and removes the labelling risk.
+1. **Restate FY2027 now.** By 31 December 2026, map the GL to IFRS 18 categories, re-map July–November and run both bases in parallel. Name a project lead and budget the GL tagging and ¶83 analysis ([R1] ¶83, ¶C3).
+2. **Review the term loan in Q3 FY2027.** Confirm its definitions; if unclear, agree with the lender to keep the current basis or reset the 4.0x threshold.
+3. **Redefine EBITDA as 1,965 (the ¶118(b) basis)** from FY2027 briefings, with a bridge from 2,145. This avoids MPM status and the labelling risk.
 4. **Formalise adjusted profit after tax.** Document it, adopt a B141 tax method (the statutory rate is the simplest), and put controls in place. Alternatively, drop the measure.
 5. **Build the expense notes.** Tag depreciation and amortisation, employee benefits and write-downs by function to support the ¶83 note. Draft the ¶82(b) descriptions. Confirm whether WPPF counts as an employee benefit.
 6. **Relabel "other" lines.** Present interest, dividends, the disposal gain and write-downs separately where they are material.
@@ -212,35 +216,39 @@ Operating cash flow rises by 220 purely through reclassification; total cash doe
 
 ## 10. Matters that cannot be verified
 
-1. **Amended IAS 7 text.** It was not supplied and its full text sits behind registration. The paragraph numbers come from EY's guide ([R4] p. 137), and the IASB's Project Summary corroborates the classifications ([R3] p. 15).
-2. **Early adoption.** The SRO does not say whether earlier application is permitted in Pakistan ([R2] p. 1).
-3. **ICAP status page.** ICAP's page still lists IFRS 18 as "not yet notified" ([R6], single-page table, row "IFRS 18"), which conflicts with the SRO. It appears to be out of date.
-4. **Loan agreement.** Definitions, frozen-GAAP clause and testing frequency.
-5. **Tax on the vehicle gain.** Rate unknown; 29.8% is illustrative.
-6. **Function-line analysis.** The split of depreciation, amortisation, employee benefits and write-downs is not given, and it is unclear whether WPPF is included in the 1,150.
-7. **T-bills.** Measurement basis and cash-equivalent status (affects lines, not category).
-8. **Supplier payable.** It is not known whether it carries interest ([R1] B67).
-9. **Impairments.** None are given, so no IAS 36 impairments are assumed.
-10. **Main business activity.** Saher's trade credit is assumed not to count as financing customers as a main business activity ([R1] B32).
-11. **WWF classification.** Whether the IASB amendment on non-income taxes will be finalised is unresolved ([R7] p. 1, ¶2).
-12. **Investor briefings.** It is not known whether they are written or only oral ([R1] B119).
+These points could not be confirmed. The paper states an assumption for each or leaves it open.
+
+**Regulatory and technical**
+1. **Amended IAS 7 text.** The full text was not supplied and is available only to registered users. The paragraph numbers are taken from EY's guide ([R4] p. 137), and the IASB's Project Summary corroborates the classifications ([R3] p. 15).
+2. **Early adoption in Pakistan.** The SRO does not say whether earlier application is permitted ([R2] p. 1).
+3. **WWF classification.** The IASB has not yet decided whether to amend IFRS 18 for non-income taxes ([R6] p. 1, ¶2).
+
+**Company information not supplied**
+4. **Loan agreement.** The definitions of EBITDA and finance costs, any frozen-GAAP clause and the testing frequency.
+5. **Tax rate on the vehicle gain.** The 29.8% used in Section 7.3 is illustrative only.
+6. **Analysis by function line.** The split of depreciation, amortisation, employee benefits and write-downs, and whether WPPF is included in the 1,150.
+7. **T-bills.** Their measurement basis and whether they are cash equivalents. This affects the line items, not the category.
+8. **Supplier payable.** Whether it carries interest ([R1] B67).
+
+**Assumptions made**
+9. **Impairments.** No IAS 36 impairments arose, because none are given.
+10. **Main business activity.** Saher's trade credit does not amount to financing customers as a main business activity ([R1] B32).
+11. **Investor briefings.** They include written material, not only oral remarks ([R1] B119).
 
 ## 11. Reference list
 
 | Ref | Title | Issuing body / author | Date | URL |
 |---|---|---|---|---|
-| R1 | IFRS 18 *Presentation and Disclosure in Financial Statements* (attached edition, pp. A999–A1075) | IASB | April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ (free registration needed for the full text) |
+| R1 | IFRS 18 *Presentation and Disclosure in Financial Statements* (attached edition, pp. A999–A1075) | IASB | April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ (registration required) |
 | R2 | S.R.O. 2444(I)/2025 – Adoption of IFRS 18 and IFRS 19 | SECP | 12 December 2025 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
 | R3 | Project Summary: IFRS 18 Presentation and Disclosure in Financial Statements | IASB / IFRS Foundation | April 2024 | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf |
 | R4 | Applying IFRS: A closer look at IFRS 18 (updated April 2026) | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
 | R5 | Jurisdictional profile: Pakistan | IFRS Foundation | Updated 11 July 2024 | https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf |
-| R6 | IFRS / IAS Adoption Status | ICAP | Undated (accessed 3 December 2026) | https://temp.icap.org.pk/standards/ifrsadoption |
-| R7 | Agenda Paper 12: Presentation of non-income tax charges (IFRS 18) – background, effects analysis and questions for the IASB | IASB staff | June 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf |
+| R6 | Agenda Paper 12: Presentation of non-income tax charges (IFRS 18) – background, effects analysis and questions for the IASB | IASB staff | June 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf |
 
 [R1]: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
 [R2]: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 [R3]: https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf
 [R4]: https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf
 [R5]: https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf
-[R6]: https://temp.icap.org.pk/standards/ifrsadoption
-[R7]: https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
+[R6]: https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
