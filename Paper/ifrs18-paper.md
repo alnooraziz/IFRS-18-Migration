@@ -259,22 +259,23 @@ The changes net to zero. Total operating cash flow cannot be determined from the
 2. **WPPF and WWF.** Their legal nature and whether either is an income tax under IAS 12 have not been verified.
 3. **IASB proposals.** The scope and outcome of the proposals on non-income taxes are not settled until the exposure draft and final amendments are issued ([R9] slide 7).
 4. **Materiality judgements.** Materiality underlies the disaggregation and line-item choices in this paper and needs management's confirmation.
+5. **IFRS 18 text.** Paragraph references were checked against the edition supplied with the brief; the public 2026 text linked in Section 11 was only partly checked ([R1]).
 
 **Company information not supplied**
 
-5. **Loan agreement.** Its definitions, testing dates and any frozen-GAAP clause.
-6. **Tax effect of the 30 vehicle gain.**
-7. **Function-line splits.** How depreciation and employee benefits are allocated, and whether WPPF is included in employee benefits.
-8. **T-bills.** Their measurement basis and whether they are cash equivalents.
-9. **Supplier payable.** Whether it carries interest ([R1] B67).
-10. **Subsidiaries and non-controlling interests.** None are indicated in the brief.
-11. **FY2027 figures.** Not supplied; this paper uses FY2026 figures for illustration.
+6. **Loan agreement.** Its definitions, testing dates and any frozen-GAAP clause.
+7. **Tax effect of the 30 vehicle gain.**
+8. **Function-line splits.** How depreciation and employee benefits are allocated, and whether WPPF is included in employee benefits.
+9. **T-bills.** Their measurement basis and whether they are cash equivalents.
+10. **Supplier payable.** Whether it carries interest ([R1] B67).
+11. **Subsidiaries and non-controlling interests.** None are indicated in the brief.
+12. **FY2027 figures.** Not supplied; this paper uses FY2026 figures for illustration.
 
 **Assumptions, subject to confirmation**
 
-12. **Impairments.** None assumed under IAS 36.
-13. **Main business activity.** Trade credit is assumed not to make customer financing a main business activity ([R1] B32).
-14. **Investor briefings.** Assumed to include written material ([R1] B119).
+13. **Impairments.** None assumed under IAS 36.
+14. **Main business activity.** Trade credit is assumed not to make customer financing a main business activity ([R1] B32).
+15. **Investor briefings.** Assumed to include written material ([R1] B119).
 
 ## 11. Reference list
 
