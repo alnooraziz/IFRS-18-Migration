@@ -1,6 +1,6 @@
 # IFRS 18 Transition Manual — Saher Distributors Limited
 
-**For:** Finance team · **Version:** 1.0, 5 December 2026 · **Figures:** Rs million. Figures, classifications and conclusions follow the final IFRS 18 Analysis Paper (Paper/ifrs18-paper.md). FY2026 figures are illustrations only; Saher is a fictional company.
+**For:** Finance team · **Version:** 1.1, 5 December 2026 · **Figures:** Rs million. Figures, classifications and conclusions follow the final IFRS 18 Analysis Paper (Paper/ifrs18-paper.md). FY2026 figures are illustrations only; Saher is a fictional company.
 
 **Citations:** ([Ref] paragraph, page or slide), as in the Analysis Paper. "p. A10xx" refers to pages in the IFRS 18 edition supplied with the brief. Sources are listed in Section 10.
 
@@ -12,13 +12,7 @@
 
 ### 1.1 Purpose
 
-This manual is the finance team's working guide for moving Saher's financial statements from IAS 1 to IFRS 18. It sets out:
-
-- what must be done, by whom and by when;
-- how to classify each line item of profit or loss;
-- how to restate the comparative year;
-- how to prepare the new notes;
-- what changes in the statement of cash flows and the quarterly reports.
+This manual is the finance team's working guide for moving Saher's financial statements from IAS 1 to IFRS 18. It sets out what must be done, by whom and when, and how to classify, restate, disclose and report.
 
 Where the Analysis Paper leaves a decision to the CFO, the manual includes a **decision gate** and gives the steps for each outcome.
 
@@ -64,34 +58,54 @@ Where the Analysis Paper leaves a decision to the CFO, the manual includes a **d
 
 **New to this manual**
 
-8. **IAS 7 transition.** IAS 7 ¶64 requires the amendments to be applied when IFRS 18 is applied, but does not state whether they apply retrospectively ([R4] ¶64). Restating the comparative cash flows is recommended for consistency (Section 6).
+8. **IAS 7 transition.** IAS 7 ¶64, read from an extract of the public text, requires the amendments to be applied when IFRS 18 is applied. It does not state whether they apply retrospectively ([R4] ¶64). Restating the comparative cash flows is recommended for consistency (Section 6).
 9. **Publication deadlines.** Legal deadlines for publishing quarterly and annual reports are not in the supplied sources. The timetable uses period-ends and internal target dates.
-10. **FY2027 quarterly figures** were not supplied, so the interim comparatives in Section 7 are described but not quantified.
+10. **FY2027 quarterly figures** were not supplied, so Section 7 gives a template and checks instead of amounts.
+11. **Owner roles** (CFO, Financial Controller, Reporting Manager, Treasury, Tax Manager) are suggested; replace them with named staff.
 
 ## 2. Transition timetable
 
-All dates are internal targets or period-ends. Statutory publication deadlines must be added from Saher's reporting calendar (item 9 in Section 1.4).
+All dates are internal targets or period-ends. Add statutory publication deadlines from Saher's reporting calendar (Section 1.4, item 9).
 
-| # | Period / target date | Activity | Owner | Basis |
+### Phase 1 — Mobilise (December 2026 – January 2027)
+
+| # | Target | Activity | Owner | Basis |
 |---|---|---|---|---|
-| T1 | By 31 Dec 2026 | Appoint a project lead and budget for the work. Map the general ledger (GL) to IFRS 18 categories (Section 3). | CFO; Financial Controller | Paper Rec. 3; [R1] ¶C3 |
-| T2 | By 31 Dec 2026 | Re-map July–November 2026 transactions; start the IAS 1 / IFRS 18 parallel run | Reporting Manager | [R1] ¶C2–C3 |
-| T3 | By 31 Jan 2027 | Review the loan agreement: EBITDA and finance-cost definitions, and lender consent | Treasury; CFO | Paper Rec. 1 |
-| T4 | Q3 FY2027 (Jan–Mar 2027) | CFO decisions: EBITDA option (A, B or C) and adjusted profit after tax (keep or drop) | CFO | [R1] ¶117–125 |
-| T5 | Q3 FY2027 | Obtain legal and tax advice on WPPF and WWF; monitor the IASB exposure draft | Tax Manager | [R1] ¶67; [R9] slide 7 |
-| T6 | Q3 FY2027 | Start tagging the ¶83 expense natures by function line; draft the ¶82(b) descriptions | Reporting Manager | [R1] ¶82(b), ¶83 |
-| T7 | Q4 FY2027 (Apr–Jun 2027) | Agree classification judgements with the auditor and the audit committee | CFO | Paper Rec. 9 |
-| T8 | Q4 FY2027 | Build templates for the annual and interim statements and notes; dry-run them on FY2027 nine-month data | Reporting Manager | [R1] ¶C3–C5 |
-| T9 | 30 Jun 2027 | FY2027 year-end. The comparative period closes; finalise the restated FY2027 statement of profit or loss and statement of cash flows. | Financial Controller | [R1] ¶C2–C3 |
-| T10 | FY2027 annual statements | Disclose that IFRS 18 has been issued but not yet applied, with its known or estimable impact | Reporting Manager | [R6] ¶30–31 |
-| T11 | 1 Jul 2027 | IFRS 18 and amended IAS 7 apply | All | [R1] ¶C1; [R4] ¶64 |
-| T12 | Quarter to 30 Sep 2027 | First IFRS 18 interim report (Section 7) | Reporting Manager | [R1] ¶C4–C5 |
-| T13 | Half-year to 31 Dec 2027; nine months to 31 Mar 2028 | Interim reports with comparative reconciliations | Reporting Manager | [R1] ¶C5 |
-| T14 | 30 Jun 2028 | First annual IFRS 18 statements, including the ¶C3 reconciliation for FY2027 | Financial Controller | [R1] ¶C3 |
+| T1 | 31 Dec 2026 | Appoint a project lead and budget for the work. Build the GL design in Section 3.2 | CFO; Financial Controller | Paper Rec. 3; [R1] ¶C3 |
+| T2 | 31 Dec 2026 | Re-map July–November 2026; start the monthly parallel run (Step R2) | Reporting Manager | [R1] ¶C2–C3 |
+| T3 | 31 Jan 2027 | Review the loan agreement: EBITDA and finance-cost definitions, and lender consent | Treasury; CFO | Paper Rec. 1 |
 
-**Critical path:** T1 → T2 → T9 → T14. The loan review (T3) must be finished before T4. Any change to EBITDA reporting waits until T4.
+### Phase 2 — Capture the comparative year (January – June 2027)
+
+| # | Target | Activity | Owner | Basis |
+|---|---|---|---|---|
+| T4 | Q3 FY2027 | CFO decisions: EBITDA option (A, B or C) and adjusted profit after tax (keep or drop). Both must be made before the Q1 FY2028 report (Step D5). | CFO | [R1] ¶117–125 |
+| T5 | Q3 FY2027 | Obtain legal and tax advice on WPPF and WWF; monitor the IASB exposure draft | Tax Manager | [R1] ¶67; [R9] slide 7 |
+| T6 | Q3 FY2027 | Tag ¶83 expense natures by function line; draft the ¶82(b) descriptions | Reporting Manager | [R1] ¶82(b), ¶83 |
+| T7 | Q4 FY2027 | Agree classification judgements with the auditor and the audit committee | CFO | Paper Rec. 9 |
+| T8 | Q4 FY2027 | Build the annual and interim templates; dry-run them on nine-month FY2027 data | Reporting Manager | [R1] ¶C3–C5 |
+
+### Phase 3 — Close the comparative year (from 30 June 2027)
+
+| # | Target | Activity | Owner | Basis |
+|---|---|---|---|---|
+| T9 | 30 Jun 2027 | Finalise the restated FY2027 statement of profit or loss and statement of cash flows | Financial Controller | [R1] ¶C2–C3 |
+| T10 | FY2027 annual statements | Include the pre-adoption disclosure (Step D1) | Reporting Manager | [R6] ¶30–31 |
+
+### Phase 4 — First IFRS 18 year (FY2028)
+
+| # | Target | Activity | Owner | Basis |
+|---|---|---|---|---|
+| T11 | 1 Jul 2027 | IFRS 18 and the amended IAS 7 apply | All | [R1] ¶C1; [R4] ¶64 |
+| T12 | Quarter to 30 Sep 2027 | First IFRS 18 interim report (Section 7) | Reporting Manager | [R1] ¶C4–C5 |
+| T13 | 31 Dec 2027; 31 Mar 2028 | Half-year and nine-month reports, with comparative reconciliations | Reporting Manager | [R1] ¶C5 |
+| T14 | 30 Jun 2028 | First annual IFRS 18 statements, including the ¶C3 reconciliation | Financial Controller | [R1] ¶C3 |
+
+**Critical path:** T1 → T2 → T9 → T14. The loan review (T3) must be finished before the EBITDA decision (T4).
 
 ## 3. Statement of profit or loss — line-item mapping
+
+### 3.1 Mapping table
 
 Apply this mapping to the GL. Each IAS 1 line is split into IFRS 18 line items and categories. Amounts are the FY2026 illustration.
 
@@ -123,13 +137,25 @@ Apply this mapping to the GL. Each IAS 1 line is split into IFRS 18 line items a
 7. Do not use "Other" where a more informative label exists ([R1] B25–B26). Present items with different characteristics separately when the information is material ([R1] ¶41, B78–B79).
 8. Show interest income on its own line if it is revenue measured using the effective interest method ([R1] ¶75(b)(i)) and separate presentation is necessary ([R1] ¶23). Confirm the measurement basis of the T-bills (Section 1.4).
 
+### 3.2 GL design
+
+Give every profit-or-loss account an **IFRS 18 category attribute** and, where an IAS 1 line is split, a **reporting line attribute**. Open these sub-accounts, or tag existing accounts:
+
+| IAS 1 line | Sub-account / tag | Category |
+|---|---|---|
+| Other income | Scrap sales; Gain on disposal of delivery vehicles | Operating |
+| Other income | Interest income; Dividend income | Investing |
+| Other expenses | WPPF and WWF; Exchange loss on supplier payable | Operating |
+| Finance costs | Interest on borrowings; Interest on lease liabilities | Financing |
+| Function lines | Nature tags: depreciation, amortisation, employee benefits, impairments, inventory write-downs | For the ¶83 note ([R1] ¶83) |
+
 ## 4. Worked steps for restating the comparative year
 
 The steps below restate FY2027. The worked figures use FY2026 as an illustration, and the same steps apply to actual FY2027 balances.
 
 **Step R1 — Freeze the IAS 1 statement.** Lock the FY2027 statement of profit or loss as previously presented under IAS 1. This is column (b) of the ¶C3 reconciliation ([R1] ¶C3(b)).
 
-**Step R2 — Apply the mapping.** Run the Section 3 mapping on the FY2027 trial balance.
+**Step R2 — Apply the mapping and run it in parallel.** Run the Section 3 mapping on the FY2027 trial balance each month. **Monthly control:** IFRS 18 profit before tax must equal IAS 1 profit before tax. Any difference means an account is missing or double-counted.
 
 **Step R3 — Split the mixed IAS 1 lines:**
 
@@ -175,7 +201,7 @@ The steps below restate FY2027. The worked figures use FY2026 as an illustration
 - **Equity.** Profit is unchanged, so no adjustment to equity is expected. The statement of changes in equity shows retrospective effects for each component of equity ([R1] ¶107(b)).
 - **Statement of financial position.** Check its line items against ¶103–104 ([R1] p. A1023–A1024). A third statement of financial position at 1 July 2026 is required only if the effect on it is material ([R1] ¶37). IFRS 18 mainly reclassifies profit or loss, so one is unlikely to be needed. Record this conclusion.
 
-**Step R7 — Restate the interim comparatives.** Repeat Steps R1–R5 for the quarters and cumulative periods ending 30 September 2026, 31 December 2026 and 31 March 2027, which are needed for the FY2028 interim reports ([R1] ¶C5).
+**Step R7 — Restate the interim comparatives.** Repeat Steps R1–R5 for the quarters and cumulative periods ending 30 September 2026, 31 December 2026 and 31 March 2027, which are needed for the FY2028 interim reports ([R1] ¶C5). **Roll-forward control:** the four restated FY2027 quarters must add up to the restated FY2027 annual figures, line by line (template in Section 7.3).
 
 **Step R8 — Prepare the annual ¶C3 reconciliation.** Use the Step R3 format: each line item, its IAS 1 amount, the adjustment and the IFRS 18 amount ([R1] ¶C3). Reconciliations for other periods may be added but are not required ([R1] ¶C6).
 
@@ -224,12 +250,13 @@ FY2026 illustration:
 | Option | Result | Steps |
 |---|---|---|
 | A. Keep 2,145 | MPM | Complete items 5–7. Relabel the measure, because it includes interest income ([R1] ¶123, B135). |
-| B. Adopt the ¶118(b) subtotal, 1,965 | Not an MPM | No MPM note for EBITDA. Disclose the change and its reasons if EBITDA was previously an MPM ([R1] ¶124). |
+| B. Adopt the ¶118(b) subtotal, 1,965 | Not an MPM | No MPM note for EBITDA. If B is adopted after EBITDA has been disclosed as an MPM in an IFRS 18 report, give the ¶124 disclosures ([R1] ¶124). |
 | C. Publish B; give the lender a separate contractual figure (Paper recommendation) | Published figure is not an MPM | As for B. The lender-only figure is not a public communication ([R1] B119). |
 
 4. **Decision gate: adjusted profit after tax** (decision T4).
    - **Keep:** complete items 5–7. Adjusted profit after tax = 1,060 − 30 + tax effect = **1,030 plus the tax effect**, which cannot be determined from the brief. Select a B141 method, such as the statutory rate or a reasonable allocation, and disclose it ([R1] ¶123(e), B141).
-   - **Drop:** disclose the cessation, the reasons and its effect ([R1] ¶124–125).
+   - **Drop:** if it is dropped before the first IFRS 18 report, no MPM note arises. If it is dropped after being disclosed as an MPM, explain the cessation and its effects, give the reasons, and restate comparatives unless impracticable ([R1] ¶124–125).
+   - **Timing:** decide both gates before the Q1 FY2028 report, because MPM disclosures apply to interim statements ([R1] ¶5).
 5. **Single MPM note.** State that the measures give management's view and may not be comparable with other entities' measures ([R1] ¶122).
 6. **Content for each MPM ([R1] ¶123):**
    - the aspect of performance it communicates and why it is useful;
@@ -270,7 +297,6 @@ Covenant scenarios for the loan review (T3), on FY2026 figures with a minimum of
 - Include the basis of preparation, the accounting policies and any other necessary information ([R1] ¶113).
 - Present dividends recognised as distributions to owners, with dividends per share, in the statement of changes in equity or in the notes ([R1] ¶110).
 
-**Step D8 — Review.** Check every disclosure against the checklist in Section 8.
 
 ## 6. Statement of cash flows — required changes
 
@@ -313,7 +339,7 @@ The changes net to zero. Total operating cash flow cannot be determined from the
 
 - **Scope.** IFRS 18 generally does not apply to condensed interim statements under IAS 34. The aggregation rules (¶41–45) and MPM rules (¶117–125) do apply ([R1] ¶5).
 - **Headings and subtotals.** In the first year, the condensed interim statements must present each heading Saher expects to use under IFRS 18 and the subtotals required by ¶69–74, despite IAS 34 ¶10. This continues until the first annual IFRS 18 statements are issued ([R1] ¶C4).
-- **Reconciliations.** In the first year, each interim report must reconcile each line item of profit or loss for the comparative current period and the comparative cumulative period, from IAS 1 to IFRS 18 ([R1] ¶C5).
+- **Reconciliations.** In the first year, each interim report must reconcile each line item of profit or loss for the comparative current period and the comparative cumulative period, from IAS 1 to IFRS 18. The reconciliations form part of the information required by IAS 34 ¶16A(a) ([R1] ¶C5).
 - **Cash flows.** The amended IAS 7 classifications apply from FY2028 ([R4] ¶64).
 
 ### 7.2 FY2028 interim reports and their comparatives
@@ -330,7 +356,13 @@ The current periods follow Saher's existing IAS 34 presentation. ¶C5 requires r
 
 1. **Build the Q1 FY2028 template** with full IFRS 18 headings: operating profit, then profit before financing and income taxes, then profit for the period ([R1] ¶C4, ¶69–72).
 2. **Prepare restated comparatives** for each period in Section 7.2 using Steps R1–R5 (Step R7).
-3. **Add the line-by-line reconciliation note** for each comparative period, in the Step R3 format ([R1] ¶C5).
+3. **Add the line-by-line reconciliation note** for each comparative period, in the Step R3 format ([R1] ¶C5). Use this working template, filled from the restated FY2027 data:
+
+| Line item (Step R3 rows) | Q1 FY27 IAS 1 / Adj / IFRS 18 | Q2 FY27 | H1 FY27 | Q3 FY27 | 9M FY27 | Q4 FY27 | FY2027 |
+|---|---|---|---|---|---|---|---|
+| Each line item | IAS 1, adjustment, IFRS 18 | same | Q1 + Q2 | same | H1 + Q3 | same | 9M + Q4 = Step R8 |
+
+**Template checks:** the adjustments in each column net to nil; profit before tax is unchanged in each column; and the FY2027 column equals the annual ¶C3 reconciliation.
 4. **Apply the MPM decisions (T4)** in every quarterly report. Include the ¶122–123 note for each MPM used in quarterly communications ([R1] ¶5).
 5. **Restate the interim cash flow statement** under Section 6, with comparatives as in Step C3.
 6. **Apply the aggregation rules** and avoid "Other" labels ([R1] ¶5, ¶41–45).
@@ -338,41 +370,42 @@ The current periods follow Saher's existing IAS 34 presentation. ¶C5 requires r
 
 ## 8. Transition checklist
 
-Mark each item ☐ when open and ☑ when complete.
+Tick ☐ → ☑ on completion.
 
-| ☐ | # | Task | Owner | Due | Reference |
+| ☐ | # | Task | Owner | Due | Ref |
 |---|---|---|---|---|---|
-| ☐ | 1 | Project lead appointed and budget approved | CFO | 31 Dec 2026 | T1 |
-| ☐ | 2 | GL mapped to IFRS 18 categories (Section 3) | Financial Controller | 31 Dec 2026 | [R1] ¶47–67 |
-| ☐ | 3 | July–Nov 2026 re-mapped; parallel run started | Reporting Manager | 31 Dec 2026 | [R1] ¶C2 |
-| ☐ | 4 | Loan agreement reviewed; lender consent need confirmed | Treasury | 31 Jan 2027 | T3 |
-| ☐ | 5 | EBITDA option decided (gate D5.3) | CFO | Q3 FY2027 | [R1] ¶117–118 |
-| ☐ | 6 | Adjusted profit after tax decided (gate D5.4) | CFO | Q3 FY2027 | [R1] ¶123–125 |
-| ☐ | 7 | WPPF/WWF legal and tax advice obtained | Tax Manager | Q3 FY2027 | [R1] ¶67 |
-| ☐ | 8 | IASB non-income-tax exposure draft monitored | Tax Manager | Ongoing | [R9] slide 7 |
-| ☐ | 9 | ¶83 expense tagging live; function-line splits available | Reporting Manager | Q3 FY2027 | [R1] ¶83 |
-| ☐ | 10 | ¶82(b) descriptions drafted | Reporting Manager | Q3 FY2027 | [R1] ¶82(b) |
-| ☐ | 11 | T-bill measurement basis confirmed; interest income line decided | Financial Controller | Q3 FY2027 | [R1] ¶75(b)(i) |
-| ☐ | 12 | Supplier payable checked for a financing component | Financial Controller | Q3 FY2027 | [R1] B67 |
-| ☐ | 13 | Materiality judgements documented | Financial Controller | Q4 FY2027 | [R1] ¶41 |
-| ☐ | 14 | Classification judgements agreed with auditor and audit committee | CFO | Q4 FY2027 | T7 |
-| ☐ | 15 | Restated FY2027 profit or loss; Step R5 checks passed | Financial Controller | After 30 Jun 2027 | [R1] ¶C3 |
-| ☐ | 16 | Interim comparatives restated (Step R7) | Reporting Manager | Before Q1 FY2028 | [R1] ¶C5 |
-| ☐ | 17 | Third statement of financial position assessed | Financial Controller | After 30 Jun 2027 | [R1] ¶37 |
-| ☐ | 18 | FY2027 cash flows restated; approach agreed with auditor | Financial Controller | After 30 Jun 2027 | [R4] ¶64 |
-| ☐ | 19 | Pre-adoption note in FY2027 annual statements | Reporting Manager | FY2027 accounts | [R6] ¶30–31 |
-| ☐ | 20 | Q1 FY2028 template with headings, subtotals and reconciliations | Reporting Manager | Before 30 Sep 2027 | [R1] ¶C4–C5 |
-| ☐ | 21 | MPM note prepared, or nil-MPM conclusion documented | Reporting Manager | Each report | [R1] ¶122–123 |
-| ☐ | 22 | Covenant disclosure assessed | Treasury | Each annual report | [R1] B106 |
-| ☐ | 23 | ¶C3 reconciliation in FY2028 annual statements | Financial Controller | 30 Jun 2028 accounts | [R1] ¶C3 |
-| ☐ | 24 | Early adoption not pursued without SECP/ICAP clarification | CFO | Ongoing | [R2] p. 1 |
+| | | **Phase 1 — Mobilise** | | | |
+| ☐ | 1 | Project lead appointed; budget approved | CFO | 31 Dec 2026 | T1 |
+| ☐ | 2 | GL category and reporting-line attributes set (Section 3.2) | Financial Controller | 31 Dec 2026 | [R1] ¶47–67 |
+| ☐ | 3 | July–Nov 2026 re-mapped; monthly parallel-run control passing | Reporting Manager | 31 Dec 2026, then monthly | [R1] ¶C2 |
+| ☐ | 4 | Loan agreement reviewed; need for lender consent confirmed | Treasury | 31 Jan 2027 | T3 |
+| | | **Phase 2 — Capture the comparative year** | | | |
+| ☐ | 5 | EBITDA option decided (Step D5, item 3) | CFO | Q3 FY2027 | [R1] ¶117–118 |
+| ☐ | 6 | Adjusted profit after tax kept or dropped (Step D5, item 4) | CFO | Q3 FY2027 | [R1] ¶123–125 |
+| ☐ | 7 | WPPF/WWF advice obtained; IASB exposure draft monitored | Tax Manager | Q3 FY2027 | [R1] ¶67; [R9] slide 7 |
+| ☐ | 8 | ¶83 nature tags live; function-line splits available | Reporting Manager | Q3 FY2027 | [R1] ¶83 |
+| ☐ | 9 | ¶82(b) descriptions drafted | Reporting Manager | Q3 FY2027 | [R1] ¶82(b) |
+| ☐ | 10 | T-bill measurement basis and supplier-payable terms confirmed | Financial Controller | Q3 FY2027 | [R1] ¶75(b)(i), B67 |
+| ☐ | 11 | Materiality judgements documented | Financial Controller | Q4 FY2027 | [R1] ¶41 |
+| ☐ | 12 | Judgements agreed with auditor and audit committee | CFO | Q4 FY2027 | T7 |
+| | | **Phase 3 — Close the comparative year** | | | |
+| ☐ | 13 | Restated FY2027 profit or loss; Step R5 checks passed | Financial Controller | After 30 Jun 2027 | [R1] ¶C3 |
+| ☐ | 14 | Interim comparatives restated; roll-forward control passed | Reporting Manager | Before 30 Sep 2027 | [R1] ¶C5 |
+| ☐ | 15 | Third statement of financial position assessed | Financial Controller | After 30 Jun 2027 | [R1] ¶37 |
+| ☐ | 16 | FY2027 cash flows restated; approach agreed with auditor | Financial Controller | After 30 Jun 2027 | [R4] ¶64 |
+| ☐ | 17 | Pre-adoption note in FY2027 annual statements | Reporting Manager | FY2027 accounts | [R6] ¶30–31 |
+| | | **Phase 4 — First IFRS 18 year** | | | |
+| ☐ | 18 | Q1 FY2028 template: headings, subtotals, reconciliations | Reporting Manager | Before 30 Sep 2027 | [R1] ¶C4–C5 |
+| ☐ | 19 | MPM note, or a documented nil-MPM conclusion, in each report | Reporting Manager | Each report | [R1] ¶5, ¶122–123 |
+| ☐ | 20 | Covenant disclosure assessed | Treasury | Each annual report | [R1] B106 |
+| ☐ | 21 | ¶C3 reconciliation in the FY2028 annual statements | Financial Controller | FY2028 accounts | [R1] ¶C3 |
+| ☐ | 22 | No early adoption without SECP/ICAP clarification | CFO | Ongoing | [R2] p. 1 |
 
 ## 9. Glossary
 
 | Term | Meaning |
 |---|---|
 | Aggregation | Adding together items that share characteristics and are in the same classification ([R1] App. A, p. A1031) |
-| Classification | Sorting items based on shared characteristics ([R1] App. A, p. A1031) |
 | Disaggregation | Separating an item into component parts with characteristics that are not shared ([R1] App. A, p. A1031) |
 | Categories | Operating, investing, financing, income taxes and discontinued operations ([R1] ¶47) |
 | Operating profit or loss | The total of all income and expenses in the operating category ([R1] App. A, p. A1032) |
@@ -381,7 +414,6 @@ Mark each item ☐ when open and ☑ when complete.
 | ¶118(b) subtotal | Operating profit before depreciation, amortisation and IAS 36 impairments; not an MPM ([R1] ¶118(b)). For Saher, 1,965 on FY2026 figures. |
 | EBITDA (Saher's current definition) | IAS 1 operating profit plus depreciation and amortisation: 1,845 + 300 = 2,145 |
 | Material information | Information whose omission, misstatement or obscuring could reasonably influence primary users' decisions ([R1] App. A, p. A1032) |
-| Notes | Information provided in addition to the primary financial statements ([R1] App. A, p. A1032) |
 | Primary financial statements | Statement(s) of financial performance, statement of financial position, statement of changes in equity and statement of cash flows ([R1] App. A, p. A1032) |
 | Useful structured summary | A summary in a primary statement that gives an overview, supports comparisons and points users to the notes ([R1] App. A, pp. A1032–A1033) |
 | Specified main business activity | Investing in assets or providing financing to customers as a main business; assumed not to apply to Saher ([R1] ¶49, B31–B32) |
@@ -389,7 +421,6 @@ Mark each item ☐ when open and ☑ when complete.
 | IAS 34 | The Standard for condensed interim financial statements, used for Saher's quarterly reports ([R1] ¶5, ¶C4) |
 | WPPF / WWF | Workers' Profit Participation Fund / Workers' Welfare Fund. Classified as operating, on condition that neither is an IAS 12 tax ([R1] ¶67). |
 | Covenant cover | EBITDA divided by finance costs; the loan minimum is 4x |
-| Decision gate | A CFO decision point at which the manual gives steps for each outcome |
 
 ## 10. Reference list
 
