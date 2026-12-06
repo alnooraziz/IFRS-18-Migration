@@ -4,11 +4,12 @@
 
 **Citations:** ([Ref] paragraph, page or slide), as in the Analysis Paper. "p. A10xx" refers to pages in the IFRS 18 edition supplied with the brief.
 
-**Word count:** 4,498 words in Sections 1–9, tables included. The count excludes this title block, the reference list and Markdown syntax.
+**Word count:** 4,500 words in Sections 1–9, tables included. The count excludes this title block, the reference list and Markdown syntax.
 
 **Approvals recorded (5–6 December 2026):**
 - use the supplied IFRS 18 text where the paper is silent;
 - one look at IAS 7 ¶64 in R4;
+- your verification of IAS 8 ¶19–23 (6 December 2026);
 - decision gates for EBITDA and adjusted profit after tax;
 - the ¶119 wording correction;
 - the WPPF/WWF sensitivity.
@@ -60,7 +61,7 @@ Items 1–15 come from Paper Section 10; items 16–19 are new. Each stays open 
 | 13 | No IAS 36 impairments (assumed) | Financial Controller | Impairment review | Each year-end |
 | 14 | No specified main business activity (assumed) ([R1] ¶49, B32) | Financial Controller | Assessment memo | Q3 FY2027 |
 | 15 | Investor briefings include written material (assumed) ([R1] B119) | CFO | Briefing inventory (Step D5) | Q3 FY2027 |
-| 16 | IAS 7 ¶64 is silent on retrospective application; it was read from an extract of the public text ([R4] ¶64) | Financial Controller | Auditor agreement (Step C3) | Q4 FY2027 |
+| 16 | IAS 7 transition (resolved): retrospective application required ([R4] ¶64; [R6] ¶19(b), ¶23; [R1] ¶C2); ¶64 read from an extract | Financial Controller | Restated FY2027 cash flows or impracticability memo (Step C3) | FY2027 close |
 | 17 | Statutory publication deadlines are not in the supplied sources | Reporting Manager | Saher's reporting calendar | 31 Dec 2026 |
 | 18 | FY2027 quarterly figures not supplied | Reporting Manager | Restated quarters (Step R7) | Before 30 Sep 2027 |
 | 19 | Owner roles are suggested | CFO | Named staff assigned | 31 Dec 2026 |
@@ -167,7 +168,7 @@ The operating classification is the approved conclusion. Only IAS 12 taxes belon
 | Profit for the year | 1,060 | 1,060 |
 | ¶118(b) subtotal | 1,965 | 2,035 |
 
-If the classification changes, revisit Steps R3–R5, D5 and covenant scenario B (Step D6).
+If the classification changes, revisit Steps R3–R5, D5 and covenant scenarios B and C (Step D6).
 
 ## 4. Worked steps for restating the comparative year
 
@@ -381,7 +382,7 @@ Starting-point bridge: profit before tax 1,510 + finance costs 410 − associate
 
 The changes net to zero.
 
-**Step C3 — FY2027 comparative.** Paper Rec. 7 envisages reclassifying actual FY2027 cash flows, so apply Steps C1–C2 to FY2027. IAS 7 ¶64 does not state whether this is retrospective ([R4] ¶64), so agree the approach with the auditor at T7 (register item 16).
+**Step C3 — FY2027 comparative.** IAS 7 ¶64 has no specific transitional provisions ([R4] ¶64), so apply Steps C1–C2 retrospectively to FY2027 and its interim periods ([R6] ¶19(b); [R1] ¶C2; Paper Rec. 7), unless impracticable ([R6] ¶23; register item 16).
 
 **Step C4 — Controls.**
 
@@ -451,7 +452,7 @@ Tick ☐ → ☑ and record the working-paper (WP) reference, completion date an
 | ☐ | 11 | Restated FY2027 profit or loss; Step R5 checks passed | Financial Controller | FY2027 close | [R1] ¶C3 | |
 | ☐ | 12 | Interim comparatives restated; roll-forward control passed | Reporting Manager | Before 30 Sep 2027 | [R1] ¶C5 | |
 | ☐ | 13 | Third statement of financial position assessed | Financial Controller | FY2027 close | [R1] ¶37 | |
-| ☐ | 14 | FY2027 cash flows restated; Step C4 controls passed | Financial Controller | FY2027 close | [R4] ¶64 | |
+| ☐ | 14 | FY2027 cash flows restated; Step C4 controls passed | Financial Controller | FY2027 close | [R6] ¶19(b) | |
 | ☐ | 15 | Pre-adoption note included (Step D1) | Reporting Manager | FY2027 accounts | [R6] ¶30–31 | |
 | ☐ | 16 | Consequential-amendment review done (Step D8) | Reporting Manager | Q4 FY2027 | [R1] App. D | |
 | | | **Phase 4 — First IFRS 18 year** | | | | |
